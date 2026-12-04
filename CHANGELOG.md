@@ -1,5 +1,9 @@
 # Changelog
 
+## Changed in v75
+
+* Updated for 12.1.7
+
 ## Changed in v74
 
 * More Than Just Their Roots: tweak Fuunid's location
