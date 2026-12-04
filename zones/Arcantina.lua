@@ -5,6 +5,7 @@ Scarred Spear: 92375
 Ebon Banner: 92376
 Stormstout Brewery Lantern: 95782
 Wooden Toy Sword: 95783
+Weathered Tome: 92381
 --]]
 
 ns.RegisterPoints(ns.ARCANTINA, {
